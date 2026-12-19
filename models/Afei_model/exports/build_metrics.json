@@ -1,0 +1,143 @@
+{
+  "height_calibration": {
+    "raw_peak_z_mm": 102.51067352294922,
+    "body_xy_scale": [
+      1.2556603773584902,
+      1.2452830188679243
+    ],
+    "body_z_scale": 1.0990315959477635,
+    "head_xy_scale": 0.916530278232406,
+    "head_z_scale": 1.0427969412370213,
+    "head_z_offset_mm": 3.1021832061216443,
+    "head_lift_relative_to_body_mm": 0.6594189575686581,
+    "chin_z_mm": 48.39999999999999,
+    "head_to_total_height_ratio": 0.56,
+    "skull_crown_z_mm": 98.66127787272418,
+    "eye_center_z_mm": 66.13925830389958,
+    "skull_above_eye_height_fraction": 0.6470591466293312,
+    "crest_peak_z_mm": 110.0,
+    "crest_prominence_mm": 11.338722127275823
+  },
+  "head_cage_vertices": 152,
+  "onepiece_manifold": {
+    "verts": 540215,
+    "faces": 1080426,
+    "non_manifold_edges": 0,
+    "non_contiguous_edges": 0,
+    "boundary_edges": 0,
+    "degenerate_faces": 0,
+    "sliver_faces": 0,
+    "signed_volume_mm3": 100256.9
+  },
+  "onepiece_com_balance": {
+    "bbox_min_mm": [
+      -30.835,
+      -23.112,
+      0.0
+    ],
+    "bbox_max_mm": [
+      30.835,
+      30.643,
+      110.0
+    ],
+    "height_mm": 110.0,
+    "volume_mm3": 100256.79,
+    "com_mm": [
+      -0.0,
+      -0.713,
+      63.565
+    ],
+    "sole_contact_verts": 96,
+    "hull_vertices": 48,
+    "min_tipping_margin_mm": 7.203
+  },
+  "pegged_manifold": {
+    "verts": 540442,
+    "faces": 1080880,
+    "non_manifold_edges": 0,
+    "non_contiguous_edges": 0,
+    "boundary_edges": 0,
+    "degenerate_faces": 0,
+    "sliver_faces": 0,
+    "signed_volume_mm3": 100093.53
+  },
+  "starbase_manifold": {
+    "verts": 1576,
+    "faces": 3148,
+    "non_manifold_edges": 0,
+    "non_contiguous_edges": 0,
+    "boundary_edges": 0,
+    "degenerate_faces": 0,
+    "sliver_faces": 0,
+    "signed_volume_mm3": 17982.93
+  },
+  "starbase_peg_fit": {
+    "positive_x_center_mm": [
+      10.0774,
+      -4.1701
+    ],
+    "nominal_radial_clearance_mm": 0.2
+  },
+  "multicolor_manifolds": {
+    "Peach_Skin": {
+      "verts": 369301,
+      "faces": 738598,
+      "non_manifold_edges": 0,
+      "non_contiguous_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "sliver_faces": 0,
+      "signed_volume_mm3": 81056.88
+    },
+    "Scarlet_Red": {
+      "verts": 238751,
+      "faces": 477502,
+      "non_manifold_edges": 0,
+      "non_contiguous_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "sliver_faces": 0,
+      "signed_volume_mm3": 23114.19
+    },
+    "Jet_Black": {
+      "verts": 29772,
+      "faces": 59512,
+      "non_manifold_edges": 0,
+      "non_contiguous_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "sliver_faces": 0,
+      "signed_volume_mm3": 1666.72
+    },
+    "Pure_White": {
+      "verts": 9815,
+      "faces": 19622,
+      "non_manifold_edges": 0,
+      "non_contiguous_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "sliver_faces": 0,
+      "signed_volume_mm3": 1012.61
+    },
+    "Cheek_Purple": {
+      "verts": 17604,
+      "faces": 35200,
+      "non_manifold_edges": 0,
+      "non_contiguous_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "sliver_faces": 0,
+      "signed_volume_mm3": 29.7
+    },
+    "Mouth_Warm": {
+      "verts": 2842,
+      "faces": 5680,
+      "non_manifold_edges": 0,
+      "non_contiguous_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "sliver_faces": 0,
+      "signed_volume_mm3": 6.7
+    }
+  }
+}

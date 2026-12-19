@@ -11,7 +11,9 @@
 
 ## 模型下载
 
-全部 13 份 Blender 母模与 14 份一体式 STL 托管在 [Releases (`v1.0.0`)](https://github.com/Yanqs2000/star-cat-model/releases/tag/v1.0.0)。母模使用 Blender 5.2.3 LTS 保存（吉吉与米米共用同一份母模），一体式 STL 单位为毫米；阿杰、妮妮角色高 110 mm，含一体支架和底座总高 120 mm。
+**新版阿飞（第 29 轮）** 调整了头身比例、肩线和掌形。[下载新版 Blender 母模](https://github.com/Yanqs2000/star-cat-model/raw/refs/heads/main/models/Afei_model/CH_Afei_v2_master.blend) · [查看前后对照](docs/gallery/afei-29.png) · [从源码生成 110 mm STL](models/Afei_model/qa/gate_29_head_and_shoulders.md#生成与检查)
+
+下表列出初版的 13 份 Blender 母模与 14 份一体式 STL，均托管在 [Releases (`v1.0.0`)](https://github.com/Yanqs2000/star-cat-model/releases/tag/v1.0.0)。母模使用 Blender 5.2.3 LTS 保存（吉吉与米米共用同一份母模），一体式 STL 单位为毫米；阿杰、妮妮角色高 110 mm，含一体支架和底座总高 120 mm。
 
 | 星座 | 角色 | 高度 | Blender 母模 | 一体式 STL |
 | --- | --- | --- | --- | --- |

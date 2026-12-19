@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.blend1
+models/*/exports/*.stl
+models/*/exports/*.obj
+models/*/exports/*.mtl
+models/*/exports/*.3mf
+models/*/exports/*_With_StarBase/
+models/*/renders/
+models/*/audit/*.png
+models/*/exports/audit/

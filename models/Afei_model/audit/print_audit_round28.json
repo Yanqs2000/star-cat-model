@@ -1,0 +1,782 @@
+{
+  "round": "28",
+  "overall_passed": true,
+  "wip_gates_1_to_4_passed": true,
+  "timestamp": "2026-12-19T07:58:12Z",
+  "elapsed_seconds": 178.46,
+  "primary_mesh_file": "models/Afei_model/exports/CH_Afei_110mm_OnePiece_Watertight.stl",
+  "stl_roundtrip_clay_render": "models/Afei_model/audit/round28_stl_roundtrip_clay.png",
+  "gates": {
+    "1_scale_and_bbox": {
+      "passed": true,
+      "bounds_mm": {
+        "x": [
+          -31.7161,
+          31.7161
+        ],
+        "y": [
+          -23.7722,
+          31.5188
+        ],
+        "z": [
+          0.0,
+          110.0
+        ]
+      },
+      "dimensions_mm": {
+        "width_x": 63.4322,
+        "depth_y": 55.291,
+        "height_z": 110.0
+      },
+      "x_center_offset_mm": 0.0,
+      "z_min_ok": true,
+      "z_max_ok": true,
+      "failures": []
+    },
+    "2_watertight_manifold": {
+      "passed": true,
+      "vertex_count": 535622,
+      "edge_count": 1606860,
+      "triangle_count": 1071240,
+      "non_manifold_edges": 0,
+      "non_contiguous_edges": 0,
+      "open_boundary_edges": 0,
+      "degenerate_triangles": 0,
+      "sliver_aspect_ratio_threshold": 50.0,
+      "sliver_triangle_count": 2691,
+      "max_triangle_aspect_ratio": 4938.285,
+      "p99_triangle_aspect_ratio": 15.344,
+      "loose_vertices": 0,
+      "loose_edges": 0,
+      "duplicate_coincident_vertices": 0,
+      "self_intersecting_non_adjacent_pairs": 0,
+      "signed_volume_mm3": 104788.766,
+      "signed_volume_cm3": 104.789,
+      "estimated_resin_mass_g": 120.51,
+      "shell_count": 1,
+      "shells": [
+        {
+          "face_count": 1071240,
+          "signed_volume_mm3": 104788.8599,
+          "non_manifold_edges": 0,
+          "boundary_edges": 0,
+          "bounds_mm": {
+            "x": [
+              -31.716,
+              31.716
+            ],
+            "y": [
+              -23.772,
+              31.519
+            ],
+            "z": [
+              0.0,
+              110.0
+            ]
+          }
+        }
+      ],
+      "failures": []
+    },
+    "3_freestanding_balance": {
+      "passed": true,
+      "com_mm": [
+        -0.0,
+        -0.6674,
+        64.1591
+      ],
+      "contact_vertex_count": 96,
+      "sole_flat_area_neg_x_mm2": 235.76,
+      "sole_flat_area_pos_x_mm2": 235.76,
+      "sole_median_z_mm": [
+        0.0,
+        0.0
+      ],
+      "sole_coplanar_ok": true,
+      "support_hull_area_mm2": 662.18,
+      "support_hull_xy_bounds_mm": {
+        "x": [
+          -17.142,
+          17.142
+        ],
+        "y": [
+          -14.872,
+          6.253
+        ]
+      },
+      "com_inside_support_hull": true,
+      "min_tipping_distance_mm": 6.9206,
+      "weakest_hull_edge": {
+        "edge_p0": [
+          9.903,
+          6.253
+        ],
+        "edge_p1": [
+          -9.903,
+          6.253
+        ],
+        "outward_normal_xy": [
+          0.0,
+          1.0
+        ],
+        "signed_margin_mm": 6.9206
+      },
+      "failures": []
+    },
+    "4_thickness_and_facial_relief": {
+      "passed": true,
+      "detected_front_axis": "-Y",
+      "neck_and_ankles": {
+        "passed": true,
+        "crotch_z_mm": 18.0,
+        "head_widest_z_mm": 59.5,
+        "neck": {
+          "z_mm": 47.0,
+          "effective_diameter_mm": 18.297,
+          "min_caliper_mm": 18.297,
+          "eq_diameter_mm": 19.814,
+          "x_width_mm": 23.292,
+          "y_depth_mm": 19.005
+        },
+        "ankle_neg_x": {
+          "z_mm": 9.0,
+          "effective_diameter_mm": 10.888,
+          "min_caliper_mm": 10.888,
+          "eq_diameter_mm": 11.122,
+          "x_width_mm": 10.899,
+          "y_depth_mm": 11.382
+        },
+        "ankle_pos_x": {
+          "z_mm": 9.0,
+          "effective_diameter_mm": 10.888,
+          "min_caliper_mm": 10.888,
+          "eq_diameter_mm": 11.122,
+          "x_width_mm": 10.899,
+          "y_depth_mm": 11.382
+        },
+        "failures": []
+      },
+      "hair_crest_tips": {
+        "passed": true,
+        "detected_tip_count": 3,
+        "tips": [
+          {
+            "name": "crown_flame_peak",
+            "tip_xyz_mm": [
+              0.0,
+              -2.483,
+              110.0
+            ],
+            "raycast_sample_count": 3238,
+            "raycast_p10_mm": 56.12,
+            "raycast_median_mm": 60.235,
+            "perp_slice_min_diam_mm": 8.437,
+            "perp_slices_mm": [
+              {
+                "depth_mm": 0.55,
+                "diameter_mm": 8.437
+              },
+              {
+                "depth_mm": 1.0,
+                "diameter_mm": 10.63
+              },
+              {
+                "depth_mm": 1.6,
+                "diameter_mm": 12.81
+              }
+            ],
+            "effective_min_thickness_mm": 8.437,
+            "passed": true
+          },
+          {
+            "name": "rear_tail_upper",
+            "tip_xyz_mm": [
+              -0.0,
+              31.505,
+              101.819
+            ],
+            "raycast_sample_count": 33406,
+            "raycast_p10_mm": 3.642,
+            "raycast_median_mm": 4.002,
+            "perp_slice_min_diam_mm": 2.274,
+            "perp_slices_mm": [
+              {
+                "depth_mm": 0.55,
+                "diameter_mm": 2.274
+              },
+              {
+                "depth_mm": 1.0,
+                "diameter_mm": 3.437
+              },
+              {
+                "depth_mm": 1.6,
+                "diameter_mm": 4.022
+              }
+            ],
+            "effective_min_thickness_mm": 2.274,
+            "passed": true
+          },
+          {
+            "name": "rear_tail_lower",
+            "tip_xyz_mm": [
+              0.0,
+              30.207,
+              89.566
+            ],
+            "raycast_sample_count": 26282,
+            "raycast_p10_mm": 2.835,
+            "raycast_median_mm": 12.005,
+            "perp_slice_min_diam_mm": 2.113,
+            "perp_slices_mm": [
+              {
+                "depth_mm": 0.55,
+                "diameter_mm": 2.113
+              },
+              {
+                "depth_mm": 1.0,
+                "diameter_mm": 2.914
+              },
+              {
+                "depth_mm": 1.6,
+                "diameter_mm": 3.716
+              }
+            ],
+            "effective_min_thickness_mm": 2.113,
+            "passed": true
+          }
+        ],
+        "forehead_v_tip_min_wall_mm": 12.815,
+        "failures": []
+      },
+      "facial_relief": {
+        "passed": true,
+        "estimated_head_yaw_deg": 0.0,
+        "intrinsic_lr_symmetry_mean_err_mm": 0.0033,
+        "brows_relief_max_mm": {
+          "left": 0.707,
+          "right": 0.711,
+          "ok": true
+        },
+        "eyes_lashes_relief_mm": {
+          "left_ptv": 2.157,
+          "right_ptv": 2.165,
+          "left_step": 0.916,
+          "right_step": 0.916,
+          "ok": true
+        },
+        "smile_cavity_mm": {
+          "min_depth_mm": -0.853,
+          "corner_upturn_delta_z_mm": -2.0,
+          "ok": true
+        },
+        "cheek_crescents_mm": {
+          "left_quad_residual_p98": 0.897,
+          "right_quad_residual_p98": 0.897,
+          "left_step_p99": 0.361,
+          "right_step_p99": 0.361,
+          "ok": true
+        },
+        "failures": []
+      },
+      "failures": []
+    },
+    "5_star_gift_base": {
+      "passed": true,
+      "skipped": false,
+      "star_base_file": "models/Afei_model/exports/CH_Afei_110mm_Pegged_With_StarBase/CH_Afei_StarBase.stl",
+      "pegged_figure_file": "models/Afei_model/exports/CH_Afei_110mm_Pegged_With_StarBase/CH_Afei_110mm_Pegged.stl",
+      "star_base_dimensions_mm": {
+        "diameter_x": 68.0,
+        "diameter_y": 68.0,
+        "deck_z": 5.1,
+        "total_z_max": 9.0,
+        "peg_height": 3.9,
+        "flat_bottom_area_mm2": 3565.3
+      },
+      "star_base_manifold_passed": true,
+      "pegged_figure_manifold_passed": true,
+      "star_base_manifold": {
+        "passed": true,
+        "vertex_count": 1576,
+        "edge_count": 4722,
+        "triangle_count": 3148,
+        "non_manifold_edges": 0,
+        "non_contiguous_edges": 0,
+        "open_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "sliver_aspect_ratio_threshold": 50.0,
+        "sliver_triangle_count": 0,
+        "max_triangle_aspect_ratio": 10.165,
+        "p99_triangle_aspect_ratio": 9.365,
+        "loose_vertices": 0,
+        "loose_edges": 0,
+        "duplicate_coincident_vertices": 0,
+        "self_intersecting_non_adjacent_pairs": 0,
+        "signed_volume_mm3": 17982.928,
+        "signed_volume_cm3": 17.983,
+        "estimated_resin_mass_g": 20.68,
+        "shell_count": 1,
+        "shells": [
+          {
+            "face_count": 3148,
+            "signed_volume_mm3": 17982.9269,
+            "non_manifold_edges": 0,
+            "boundary_edges": 0,
+            "bounds_mm": {
+              "x": [
+                -34.0,
+                34.0
+              ],
+              "y": [
+                -34.0,
+                34.0
+              ],
+              "z": [
+                0.0,
+                9.0
+              ]
+            }
+          }
+        ],
+        "failures": []
+      },
+      "pegged_figure_manifold": {
+        "passed": true,
+        "vertex_count": 535862,
+        "edge_count": 1607580,
+        "triangle_count": 1071720,
+        "non_manifold_edges": 0,
+        "non_contiguous_edges": 0,
+        "open_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "sliver_aspect_ratio_threshold": 50.0,
+        "sliver_triangle_count": 2719,
+        "max_triangle_aspect_ratio": 4254.577,
+        "p99_triangle_aspect_ratio": 15.455,
+        "loose_vertices": 0,
+        "loose_edges": 0,
+        "duplicate_coincident_vertices": 0,
+        "self_intersecting_non_adjacent_pairs": 0,
+        "signed_volume_mm3": 104625.398,
+        "signed_volume_cm3": 104.625,
+        "estimated_resin_mass_g": 120.32,
+        "shell_count": 1,
+        "shells": [
+          {
+            "face_count": 1071720,
+            "signed_volume_mm3": 104625.4974,
+            "non_manifold_edges": 0,
+            "boundary_edges": 0,
+            "bounds_mm": {
+              "x": [
+                -31.716,
+                31.716
+              ],
+              "y": [
+                -23.772,
+                31.519
+              ],
+              "z": [
+                0.0,
+                110.0
+              ]
+            }
+          }
+        ],
+        "failures": []
+      },
+      "peg_socket_pairs": [
+        {
+          "side": "neg_x_foot",
+          "peg_center_xy_mm": [
+            -10.0774,
+            -4.1701
+          ],
+          "socket_center_xy_mm": [
+            -10.0774,
+            -4.1701
+          ],
+          "xy_alignment_err_mm": 0.0,
+          "peg_radius_mm": 2.1944,
+          "socket_radius_mm": 2.3939,
+          "radial_clearance_mm": 0.1995,
+          "radial_clearance_caliper_mm": 0.1992,
+          "peg_height_mm": 3.9,
+          "socket_depth_mm": 4.6,
+          "axial_headroom_mm": 0.7
+        },
+        {
+          "side": "pos_x_foot",
+          "peg_center_xy_mm": [
+            10.0774,
+            -4.1701
+          ],
+          "socket_center_xy_mm": [
+            10.0774,
+            -4.1701
+          ],
+          "xy_alignment_err_mm": 0.0,
+          "peg_radius_mm": 2.1944,
+          "socket_radius_mm": 2.3939,
+          "radial_clearance_mm": 0.1995,
+          "radial_clearance_caliper_mm": 0.1992,
+          "peg_height_mm": 3.9,
+          "socket_depth_mm": 4.6,
+          "axial_headroom_mm": 0.7
+        }
+      ],
+      "failures": []
+    }
+  },
+  "multicolor_audit": {
+    "file": "models/Afei_model/exports/CH_Afei_110mm_Multicolor_Parts.3mf",
+    "passed": true,
+    "object_count": 7,
+    "shell_count": 20,
+    "bounds_mm": {
+      "x": [
+        -31.7161,
+        31.7161
+      ],
+      "y": [
+        -23.7722,
+        31.5188
+      ],
+      "z": [
+        0.0,
+        110.0
+      ]
+    },
+    "non_manifold_edges": 0,
+    "open_boundary_edges": 0,
+    "degenerate_triangles": 0,
+    "signed_volume_cm3": 111.51,
+    "failures": []
+  },
+  "blend_scene_audit": {
+    "blend_file": "models/Afei_model/CH_Afei_v2_master.blend",
+    "passed": true,
+    "inspected_object_count": 28,
+    "sheet_violations": [],
+    "negative_scale_objects": [],
+    "objects": [
+      {
+        "name": "SM_Afei_BackVest",
+        "type": "MESH",
+        "base_cage_verts": 3444,
+        "eval_tris": 110336,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 1630.744
+      },
+      {
+        "name": "SM_Afei_Boot_L",
+        "type": "MESH",
+        "base_cage_verts": 626,
+        "eval_tris": 20736,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 1470.311
+      },
+      {
+        "name": "SM_Afei_Boot_R",
+        "type": "MESH",
+        "base_cage_verts": 626,
+        "eval_tris": 20736,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 1470.311
+      },
+      {
+        "name": "SM_Afei_Brow_L",
+        "type": "MESH",
+        "base_cage_verts": 202,
+        "eval_tris": 6720,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 53.441
+      },
+      {
+        "name": "SM_Afei_Brow_R",
+        "type": "MESH",
+        "base_cage_verts": 202,
+        "eval_tris": 6720,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 53.441
+      },
+      {
+        "name": "SM_Afei_Cheek_L",
+        "type": "MESH",
+        "base_cage_verts": 542,
+        "eval_tris": 17600,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 16.162
+      },
+      {
+        "name": "SM_Afei_Cheek_R",
+        "type": "MESH",
+        "base_cage_verts": 542,
+        "eval_tris": 17600,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 16.162
+      },
+      {
+        "name": "SM_Afei_Ear_L",
+        "type": "MESH",
+        "base_cage_verts": 5048,
+        "eval_tris": 161472,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 1431.478
+      },
+      {
+        "name": "SM_Afei_Ear_R",
+        "type": "MESH",
+        "base_cage_verts": 5048,
+        "eval_tris": 161472,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 1431.478
+      },
+      {
+        "name": "SM_Afei_Eyelash_L",
+        "type": "MESH",
+        "base_cage_verts": 582,
+        "eval_tris": 18880,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 34.644
+      },
+      {
+        "name": "SM_Afei_Eyelash_R",
+        "type": "MESH",
+        "base_cage_verts": 582,
+        "eval_tris": 18880,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 34.644
+      },
+      {
+        "name": "SM_Afei_EyeWhite_L",
+        "type": "MESH",
+        "base_cage_verts": 1842,
+        "eval_tris": 3680,
+        "modifiers": [],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 548.87
+      },
+      {
+        "name": "SM_Afei_EyeWhite_R",
+        "type": "MESH",
+        "base_cage_verts": 1842,
+        "eval_tris": 3680,
+        "modifiers": [],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 548.87
+      },
+      {
+        "name": "SM_Afei_HairCrest",
+        "type": "MESH",
+        "base_cage_verts": 7874,
+        "eval_tris": 252928,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 9977.715
+      },
+      {
+        "name": "SM_Afei_HairCrest_LowerTail",
+        "type": "MESH",
+        "base_cage_verts": 3506,
+        "eval_tris": 112896,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 1171.885
+      },
+      {
+        "name": "SM_Afei_Head",
+        "type": "MESH",
+        "base_cage_verts": 152,
+        "eval_tris": 307200,
+        "modifiers": [
+          "SUBSURF",
+          "DISPLACE"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 72910.798
+      },
+      {
+        "name": "SM_Afei_HighlightA_L",
+        "type": "MESH",
+        "base_cage_verts": 1842,
+        "eval_tris": 3680,
+        "modifiers": [],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 5.974
+      },
+      {
+        "name": "SM_Afei_HighlightA_R",
+        "type": "MESH",
+        "base_cage_verts": 1842,
+        "eval_tris": 3680,
+        "modifiers": [],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 5.974
+      },
+      {
+        "name": "SM_Afei_HighlightB_L",
+        "type": "MESH",
+        "base_cage_verts": 1842,
+        "eval_tris": 3680,
+        "modifiers": [],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 1.007
+      },
+      {
+        "name": "SM_Afei_HighlightB_R",
+        "type": "MESH",
+        "base_cage_verts": 1842,
+        "eval_tris": 3680,
+        "modifiers": [],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 1.007
+      },
+      {
+        "name": "SM_Afei_Iris_L",
+        "type": "MESH",
+        "base_cage_verts": 1842,
+        "eval_tris": 3680,
+        "modifiers": [],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 103.0
+      },
+      {
+        "name": "SM_Afei_Iris_R",
+        "type": "MESH",
+        "base_cage_verts": 1842,
+        "eval_tris": 3680,
+        "modifiers": [],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 103.0
+      },
+      {
+        "name": "SM_Afei_MouthInlay",
+        "type": "MESH",
+        "base_cage_verts": 2842,
+        "eval_tris": 5680,
+        "modifiers": [],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 7.291
+      },
+      {
+        "name": "SM_Afei_Pants",
+        "type": "MESH",
+        "base_cage_verts": 154,
+        "eval_tris": 18176,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 6992.49
+      },
+      {
+        "name": "SM_Afei_Sole_L",
+        "type": "MESH",
+        "base_cage_verts": 240,
+        "eval_tris": 476,
+        "modifiers": [],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 588.583
+      },
+      {
+        "name": "SM_Afei_Sole_R",
+        "type": "MESH",
+        "base_cage_verts": 240,
+        "eval_tris": 476,
+        "modifiers": [],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 588.583
+      },
+      {
+        "name": "SM_Afei_Torso",
+        "type": "MESH",
+        "base_cage_verts": 1760,
+        "eval_tris": 232576,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 12963.004
+      },
+      {
+        "name": "SM_Afei_Waistband",
+        "type": "MESH",
+        "base_cage_verts": 242,
+        "eval_tris": 8448,
+        "modifiers": [
+          "SUBSURF"
+        ],
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 1795.793
+      }
+    ],
+    "failures": []
+  },
+  "all_failures": []
+}
