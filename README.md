@@ -11,9 +11,9 @@
 
 ## 模型下载
 
-**新版阿飞（第 29 轮）** 调整了头身比例、肩线和掌形。[下载新版 Blender 母模](https://github.com/Yanqs2000/star-cat-model/raw/refs/heads/main/models/Afei_model/CH_Afei_v2_master.blend) · [查看前后对照](docs/gallery/afei-29.png) · [从源码生成 110 mm STL](models/Afei_model/qa/gate_29_head_and_shoulders.md#生成与检查)
+**阿飞已更新至第 29 轮**，调整了头身比例、肩线和掌形。[下载 Blender 母模](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_Afei_v2_master.blend?v=29) · [下载 110 mm 一体式 STL](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_Afei_110mm_OnePiece_Watertight.stl?v=29) · [查看前后对照](docs/gallery/afei-29.png) · [构建与检查](models/Afei_model/qa/gate_29_head_and_shoulders.md#生成与检查)
 
-下表列出初版的 13 份 Blender 母模与 14 份一体式 STL，均托管在 [Releases (`v1.0.0`)](https://github.com/Yanqs2000/star-cat-model/releases/tag/v1.0.0)。母模使用 Blender 5.2.3 LTS 保存（吉吉与米米共用同一份母模），一体式 STL 单位为毫米；阿杰、妮妮角色高 110 mm，含一体支架和底座总高 120 mm。
+下表中的 13 份 Blender 母模和 14 份一体式 STL 均可从 [Releases (`v1.0.0`)](https://github.com/Yanqs2000/star-cat-model/releases/tag/v1.0.0) 下载。母模使用 Blender 5.2.3 LTS 保存（吉吉与米米共用同一份母模），一体式 STL 单位为毫米；阿杰、妮妮角色高 110 mm，含一体支架和底座总高 120 mm。
 
 | 星座 | 角色 | 高度 | Blender 母模 | 一体式 STL |
 | --- | --- | --- | --- | --- |
@@ -27,7 +27,7 @@
 | 天秤座 | 小帅戈 | 88 mm | [.blend (3.5 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_ShuaigeSmall_master.blend) | [.stl (63.7 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_ShuaigeSmall_88mm.stl) |
 | 天秤座 | 大明星帅戈 | 110 mm | [.blend (3.8 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_ShuaigeStar_master.blend) | [.stl (62.1 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_ShuaigeStar_110mm.stl) |
 | 天蝎座 | 大尾 | 110 mm | [.blend (1.3 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_Dawei_master.blend) | [.stl (16.5 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_Dawei_110mm.stl) |
-| 射手座 | 阿飞 | 110 mm | [.blend (2.0 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_Afei_v2_master.blend) | [.stl (51.2 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_Afei_110mm_OnePiece_Watertight.stl) |
+| 射手座 | 阿飞 | 110 mm | [.blend (2.0 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_Afei_v2_master.blend?v=29) | [.stl (51.5 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_Afei_110mm_OnePiece_Watertight.stl?v=29) |
 | 摩羯座 | 阿杰 | 120 mm（含底座） | [.blend (2.1 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_Ajie_master.blend) | [.stl (7.1 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_Ajie_110mm_Stand.stl) |
 | 水瓶座 | 怪卡 | 110 mm | [.blend (2.3 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_Guaika_master.blend) | [.stl (14.7 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_Guaika_110mm.stl) |
 | 双鱼座 | 妮妮 | 120 mm（含底座） | [.blend (2.4 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_Nini_master.blend) | [.stl (11.3 MB)](https://github.com/Yanqs2000/star-cat-model/releases/download/v1.0.0/CH_Nini_110mm_Stand.stl) |
